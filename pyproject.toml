@@ -8,8 +8,6 @@ dependencies = [
     "scipy>=1.13,<2",
     "sounddevice==0.5.5",
     "pywebview>=6,<7",
-    "pystray>=0.19.5",
-    "pillow>=13.0.0",
 ]
 
 [tool.uv]

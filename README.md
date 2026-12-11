@@ -1,6 +1,6 @@
 # Room Corrector
 
-Windows speaker calibration using the Wireless Audio GUI's React, TanStack Router, shadcn, webpack, pywebview, and system-tray layout. The Python bridge uses sounddevice with shared-mode WASAPI.
+Windows speaker calibration using the Wireless Audio GUI's React, TanStack Router, shadcn, webpack, and pywebview architecture. The Python bridge uses sounddevice with shared-mode WASAPI.
 
 ## Run
 
@@ -13,7 +13,7 @@ npm run build
 uv run --locked python -m src_python
 ```
 
-For frontend development, run `npm run dev` and then `uv run --locked python -m src_python --dev` in a second terminal. Closing the window cancels measurement and hides the app. Use **Quit** in the tray to exit.
+For frontend development, run `npm run dev` and then `uv run --locked python -m src_python --dev` in a second terminal. Closing the window cancels any active measurement and exits the app.
 
 After `npm ci`, run `uv run --locked --group build python build.py` to package a standalone executable in `dist_pyinstaller`. Add `--onedir` for a directory bundle.
 
